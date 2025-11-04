@@ -1,0 +1,5 @@
+MyServiceUsers/node_modules
+.vscode
+MyServiceUsers/npm-debug.log
+.serverless
+MyServiceUsers/variables.env
